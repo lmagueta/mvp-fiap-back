@@ -1,0 +1,23 @@
+# Build output
+/target/
+
+# Log files
+*.log
+hs_err_pid*
+
+# IDE specific files
+.idea/
+*.iml
+*.iws
+.classpath
+.project
+.settings/
+
+# Maven Wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# System files
+.DS_Store
+Thumbs.db
